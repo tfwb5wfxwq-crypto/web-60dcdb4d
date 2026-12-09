@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
   <title>LDVK — Production Vidéo</title>
   <meta name="description" content="LDVK — Production vidéo à Paris.">
 
@@ -18,7 +19,7 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
-      background: #050505;
+      background: #0e0e10;
       color: #fff;
       font-family: 'General Sans', sans-serif;
       min-height: 100vh;
@@ -99,20 +100,11 @@
       cursor: pointer;
     }
 
-    .nav-links a:nth-child(1):hover {
-      color: #6366f1;
-      text-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
-    }
+    .nav-links a:hover { color: #fff; }
 
-    .nav-links a:nth-child(2):hover {
-      color: #ec4899;
-      text-shadow: 0 0 20px rgba(236, 72, 153, 0.6);
-    }
+    
 
-    .nav-links a:nth-child(3):hover {
-      color: #10b981;
-      text-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
-    }
+    
 
     .lang-toggle {
       margin-left: 2rem;
@@ -165,37 +157,13 @@
       background-clip: text;
     }
 
-    .logo span:nth-child(1):hover {
-      background: #6366f1;
-      -webkit-background-clip: text;
-      background-clip: text;
-      transform: translateY(-12px) rotate(-8deg) scale(1.1);
-      filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.6));
-    }
+    .logo span:nth-child(1):hover { background: #6366f1; -webkit-background-clip: text; background-clip: text; transform: translateY(-12px) rotate(-8deg) scale(1.1); filter: drop-shadow(0 0 22px rgba(99,102,241,0.65)); }
 
-    .logo span:nth-child(2):hover {
-      background: #ec4899;
-      -webkit-background-clip: text;
-      background-clip: text;
-      transform: translateY(-8px) rotate(6deg) scale(1.15);
-      filter: drop-shadow(0 0 20px rgba(236, 72, 153, 0.6));
-    }
+    .logo span:nth-child(2):hover { background: #ec4899; -webkit-background-clip: text; background-clip: text; transform: translateY(-8px) rotate(6deg) scale(1.15); filter: drop-shadow(0 0 22px rgba(236,72,153,0.65)); }
 
-    .logo span:nth-child(3):hover {
-      background: #10b981;
-      -webkit-background-clip: text;
-      background-clip: text;
-      transform: translateY(-14px) rotate(-5deg) scale(1.1);
-      filter: drop-shadow(0 0 20px rgba(16, 185, 129, 0.6));
-    }
+    .logo span:nth-child(3):hover { background: #10b981; -webkit-background-clip: text; background-clip: text; transform: translateY(-14px) rotate(-5deg) scale(1.1); filter: drop-shadow(0 0 22px rgba(16,185,129,0.65)); }
 
-    .logo span:nth-child(4):hover {
-      background: #f59e0b;
-      -webkit-background-clip: text;
-      background-clip: text;
-      transform: translateY(-10px) rotate(10deg) scale(1.12);
-      filter: drop-shadow(0 0 20px rgba(245, 158, 11, 0.6));
-    }
+    .logo span:nth-child(4):hover { background: #f59e0b; -webkit-background-clip: text; background-clip: text; transform: translateY(-10px) rotate(10deg) scale(1.12); filter: drop-shadow(0 0 22px rgba(245,158,11,0.65)); }
 
     .tagline {
       margin-top: 2rem;
@@ -1185,8 +1153,6 @@
 </head>
 <body>
 
-  <div class="bg-gradient"></div>
-  <div class="grain"></div>
 
   <nav>
     <div class="nav-logo"><span>L</span><span>D</span><span>V</span><span>K</span></div>
@@ -1201,25 +1167,9 @@
       <span>L</span><span>D</span><span>V</span><span>K</span>
     </h1>
     <p class="tagline">
-      <span class="tagline-link video" onclick="openModal('video')" data-i18n="tagline.video">Production Vidéo</span>
+      <span class="tagline-plain" data-i18n="tagline.video">Production vidéo</span>
     </p>
       </section>
-
-  <!-- Modal Video -->
-  <div class="modal" id="modal-video">
-    <div class="modal-content">
-      <button class="modal-close" onclick="closeModal('video')">×</button>
-      <h2 data-i18n="video.title">Production Vidéo</h2>
-      <p data-i18n="video.desc">Création de contenus audiovisuels pour les marques et créateurs.</p>
-      <ul>
-        <li><span class="icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 12h16"/><path d="M12 4v8"/></svg></span><span class="text" data-i18n="video.1">Spots publicitaires & films de marque</span></li>
-        <li><span class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="text" data-i18n="video.2">Contenus social media (TikTok, Reels, Shorts)</span></li>
-        <li><span class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span><span class="text" data-i18n="video.3">Podcasts vidéo & interviews</span></li>
-        <li><span class="icon"><svg viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></span><span class="text" data-i18n="video.4">Motion design & animation</span></li>
-        <li><span class="icon"><svg viewBox="0 0 24 24"><path d="M15 2H9a1 1 0 0 0-1 1v2c0 .6.4 1 1 1h6c.6 0 1-.4 1-1V3c0-.6-.4-1-1-1Z"/><path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2"/><circle cx="12" cy="13" r="4"/></svg></span><span class="text" data-i18n="video.5">Captation événementielle</span></li>
-      </ul>
-    </div>
-  </div>
 
   <!-- Modal Contact - iMessage Style -->
   <div class="modal" id="modal-contact">
@@ -1545,7 +1495,7 @@
         formData.append('message', chatData.message);
         formData.append('_subject', 'Nouveau message LDVK de ' + chatData.name);
 
-        fetch('https://formsubmit.co/ajax/ldvk@me.com', {
+        fetch('https://formsubmit.co/ajax/' + ['ldvk','me.com'].join('@'), {
           method: 'POST',
           body: formData
         }).then(() => {
@@ -1703,11 +1653,7 @@
     });
   </script>
 
-  <!-- Footer -->
-  <footer style="position: fixed; bottom: 0; left: 0; width: 100%; padding: 8px 20px; background: rgba(5,5,5,0.9); border-top: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: rgba(255,255,255,0.3); z-index: 5;">
-    <span>© 2018-2026 LDVK SAS — SIRET 834 994 352 00021</span>
-    <a href="/mentions-legales" style="color: rgba(255,255,255,0.4); text-decoration: none; transition: color 0.3s;">Mentions légales</a>
-  </footer>
+
 
 </body>
 </html>
