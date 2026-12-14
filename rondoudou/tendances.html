@@ -3,230 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tendances immo de la semaine · 30 novembre 2026</title>
+<title>Tendances immo de la semaine - 14 décembre 2026</title>
 <style>
-  :root {
-    --fond: #faf8f4;
-    --carte: #ffffff;
-    --texte: #1d1d1b;
-    --doux: #6b6862;
-    --ligne: #e7e3db;
-    --accent: #1f6b55;
-    --accent-clair: #e8f2ee;
+  :root{
+    --bg:#f7f5f1;
+    --card:#ffffff;
+    --ink:#1b1b1a;
+    --muted:#6a6761;
+    --line:#e5e1d8;
+    --accent:#1f5673;
   }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--fond);
-    color: var(--texte);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.55;
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;
+    font-size:17px;
   }
-  main {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 28px 18px 48px;
+  .wrap{max-width:620px;margin:0 auto;padding:28px 20px 60px;}
+  header{margin-bottom:26px;}
+  .kicker{
+    color:var(--accent);
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    margin:0 0 6px;
   }
-  header { margin-bottom: 28px; }
-  h1 {
-    font-size: 28px;
-    line-height: 1.2;
-    margin: 0 0 6px;
+  h1{font-size:28px;line-height:1.2;margin:0 0 4px;}
+  .date{color:var(--muted);font-size:15px;margin:0;}
+  .sub{color:var(--muted);font-size:15px;margin:10px 0 0;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px;
+    margin:18px 0;
   }
-  .date {
-    color: var(--accent);
-    font-weight: 600;
-    margin: 0 0 14px;
+  .card h2{font-size:20px;margin:0 0 12px;}
+  .tag{
+    display:inline-block;
+    background:var(--accent);
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    padding:4px 10px;
+    border-radius:999px;
+    margin-bottom:12px;
   }
-  .intro {
-    color: var(--doux);
-    font-size: 15px;
-    margin: 0;
+  .label{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin:16px 0 4px;
   }
-  h2 {
-    font-size: 20px;
-    margin: 36px 0 14px;
-    padding-bottom: 8px;
-    border-bottom: 2px solid var(--accent);
+  p{margin:0 0 4px;}
+  .hook{
+    background:var(--bg);
+    border-left:3px solid var(--accent);
+    padding:10px 14px;
+    border-radius:0 8px 8px 0;
+    font-style:italic;
+    margin:8px 0 2px;
   }
-  .sujet {
-    background: var(--carte);
-    border: 1px solid var(--ligne);
-    border-radius: 12px;
-    padding: 18px;
-    margin-bottom: 16px;
+  .idea{margin:14px 0 0;}
+  .idea + .idea{padding-top:14px;border-top:1px solid var(--line);}
+  .note{
+    background:#fcf8ee;
+    border:1px solid #ecdfbd;
+    border-radius:14px;
+    padding:18px 20px;
+    margin:22px 0;
+    font-size:15px;
   }
-  .sujet h3 {
-    font-size: 18px;
-    margin: 0 0 10px;
-  }
-  .sujet p { margin: 0 0 10px; }
-  .etiquette {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--accent);
-    display: block;
-    margin-bottom: 2px;
-  }
-  .idee {
-    background: var(--accent-clair);
-    border-radius: 8px;
-    padding: 12px 14px;
-    margin-top: 12px;
-  }
-  .idee p { margin: 0 0 8px; }
-  .idee p:last-child { margin-bottom: 0; }
-  .accroche {
-    font-weight: 700;
-    font-size: 17px;
-  }
-  ol.pubs {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    counter-reset: pub;
-  }
-  ol.pubs li {
-    counter-increment: pub;
-    background: var(--carte);
-    border: 1px solid var(--ligne);
-    border-radius: 12px;
-    padding: 16px 16px 16px 54px;
-    margin-bottom: 12px;
-    position: relative;
-  }
-  ol.pubs li::before {
-    content: counter(pub);
-    position: absolute;
-    left: 16px;
-    top: 16px;
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    background: var(--accent);
-    color: #fff;
-    font-weight: 700;
-    font-size: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .pub-titre { font-weight: 600; margin: 0 0 4px; }
-  .pub-compte { color: var(--doux); font-size: 14px; margin: 0 0 8px; }
-  .chiffres {
-    font-size: 14px;
-    margin: 0 0 8px;
-  }
-  .chiffres strong { color: var(--accent); }
-  a {
-    color: var(--accent);
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    word-break: break-word;
-  }
-  .note {
-    font-size: 14px;
-    color: var(--doux);
-    margin-top: 32px;
-    padding-top: 14px;
-    border-top: 1px solid var(--ligne);
-  }
+  .note strong{color:var(--accent);}
+  .source{color:var(--muted);font-size:13px;margin-top:14px;}
+  footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px;}
 </style>
 </head>
 <body>
-<main>
+  <div class="wrap">
+    <header>
+      <p class="kicker">Tendances immo de la semaine</p>
+      <h1>Ce qui bouge en immobilier</h1>
+      <p class="date">14 décembre 2026</p>
+      <p class="sub">Pour Pierre, agent immobilier à Paris. Idées de vidéos pour Insta et TikTok.</p>
+    </header>
 
-  <header>
-    <h1>Tendances immo de la semaine</h1>
-    <p class="date">30 novembre 2026</p>
-    <p class="intro">Ce qui a fait réagir sur l'immobilier à Paris du 23 au 30 novembre. Les chiffres viennent de TikTok.</p>
-  </header>
+    <section class="card">
+      <span class="tag">Le sujet de la semaine</span>
+      <h2>Les prix de l'ancien baissent encore</h2>
 
-  <h2>Les sujets qui font parler</h2>
+      <p class="label">Ce qui se dit</p>
+      <p>Les derniers indices Notaires-Insee (3e trimestre 2026) montrent que les prix de l'ancien reculent de 1,2 % sur un an, contre 0,8 % au trimestre précédent. La baisse s'accélère.</p>
 
-  <section class="sujet">
-    <h3>1. Acheter ou louer à Paris ?</h3>
-    <p><span class="etiquette">Ce qui se dit</span>Une créatrice pose la question et demande des arguments des deux côtés. Résultat : 67 commentaires pour 13 266 vues.</p>
-    <p><span class="etiquette">Pourquoi ça marche</span>Tout le monde a un avis. Une question ouverte pousse les gens à écrire.</p>
-    <div class="idee">
-      <span class="etiquette">Idée de vidéo pour Pierre</span>
-      <p class="accroche">« Acheter ou louer à Paris ? Je vous donne ma réponse d'agent, pas celle de votre banquier. »</p>
-      <p>Face caméra, 30 secondes. Un argument pour acheter, un pour louer, puis ton avis. Tu finis par : « Et vous, vous êtes de quel côté ? »</p>
-    </div>
-  </section>
+      <p class="label">Pourquoi ça marche</p>
+      <p>C'est un chiffre officiel, tout frais, qui parle à tout le monde. Les acheteurs cherchent le bon moment, les vendeurs s'inquiètent. Ça crée du débat et des partages.</p>
 
-  <section class="sujet">
-    <h3>2. « Commentez INFO » pour recevoir la fiche</h3>
-    <p><span class="etiquette">Ce qui se dit</span>Des agents présentent un bien et demandent un mot en commentaire pour envoyer la fiche ou caler une visite.</p>
-    <p><span class="etiquette">Pourquoi ça marche</span>Un 2 pièces de 58 m² à Neuilly présenté comme ça a fait 1 648 likes pour 13 226 vues. Le geste est simple et donne un contact direct.</p>
-    <div class="idee">
-      <span class="etiquette">Idée de vidéo pour Pierre</span>
-      <p class="accroche">« Ce bien ne sera pas sur les sites d'annonces. Commentez VISITE et je vous envoie tout. »</p>
-      <p>Visite rapide de ton prochain mandat : 3 plans forts, le prix, le quartier. Le mot à commenter apparaît à l'écran du début à la fin.</p>
-    </div>
-  </section>
+      <p class="label">Idées de vidéo</p>
 
-  <section class="sujet">
-    <h3>3. Des loyers qui paraissent trop beaux</h3>
-    <p><span class="etiquette">Ce qui se dit</span>Un même compte publie des locations à Paris à des prix très bas : un T3 de 70 m² dans le 15e à 735 € par mois, un T1 meublé dans le 19e à 500 €.</p>
-    <p><span class="etiquette">Pourquoi ça marche</span>Le prix étonne, donc les gens commentent. Le T3 a fait 61 943 vues et 131 commentaires.</p>
-    <div class="idee">
-      <span class="etiquette">Idée de vidéo pour Pierre</span>
-      <p class="accroche">« Un T3 de 70 m² dans le 15e à 735 € ? Avant d'envoyer un euro, regardez ça. »</p>
-      <p>Tu montres le loyer réel d'un bien comparable dans le quartier. Puis 3 réflexes avant de payer quoi que ce soit : visiter en vrai, rencontrer l'agence, ne jamais verser d'argent avant d'avoir signé.</p>
-    </div>
-  </section>
+      <div class="idea">
+        <p>Pierre face caméra, 30 secondes, explique ce que ce chiffre change pour un achat à Paris aujourd'hui.</p>
+        <p class="hook">« Les prix viennent encore de baisser. Voici ce que ça change si vous achetez à Paris ce mois-ci. »</p>
+      </div>
 
-  <section class="sujet">
-    <h3>4. Donner un nom et une ambiance au bien</h3>
-    <p><span class="etiquette">Ce qui se dit</span>Une agence présente un 3 pièces baptisé « THÉO » comme un appartement « digne de Peaky Blinders ».</p>
-    <p><span class="etiquette">Pourquoi ça marche</span>On retient une ambiance plus facilement qu'une surface. Ça change des annonces qui se ressemblent toutes.</p>
-    <div class="idee">
-      <span class="etiquette">Idée de vidéo pour Pierre</span>
-      <p class="accroche">« Cet appartement, on dirait le décor d'un film. Je vous fais visiter. »</p>
-      <p>Choisis un bien avec du caractère. Musique et lumière qui collent à l'ambiance, puis les infos pratiques à la fin : prix, surface, métro.</p>
-    </div>
-  </section>
+      <div class="idea">
+        <p>La question que tout le monde pose en ce moment, avec l'avis d'un agent de terrain.</p>
+        <p class="hook">« Acheter maintenant ou attendre ? Je vous donne ma vraie réponse d'agent. »</p>
+      </div>
 
-  <h2>Les publications qui ont le plus marché</h2>
+      <p class="source">Source : indices Notaires-Insee, 3e trimestre 2026 (publication du 24 novembre 2026).</p>
+    </section>
 
-  <ol class="pubs">
-    <li>
-      <p class="pub-titre">Visite d'une propriété d'exception à Rhode-Saint-Genèse</p>
-      <p class="pub-compte">@nikola.lozina · 28 novembre · en Belgique, pas à Paris, mais c'est le format le plus vu de la semaine</p>
-      <p class="chiffres"><strong>823 957</strong> vues · <strong>37 130</strong> likes · <strong>465</strong> commentaires</p>
-      <a href="https://www.tiktok.com/@nikola.lozina/video/7713274142149184790">Voir la vidéo</a>
-    </li>
-    <li>
-      <p class="pub-titre">T3 de 70 m² à louer, Village Suisse, Paris 15e, 735 €</p>
-      <p class="pub-compte">@agence.gnrale · 23 novembre</p>
-      <p class="chiffres"><strong>61 943</strong> vues · <strong>1 733</strong> likes · <strong>131</strong> commentaires</p>
-      <a href="https://www.tiktok.com/@agence.gnrale/video/7711368414358408481">Voir la vidéo</a>
-    </li>
-    <li>
-      <p class="pub-titre">T1 meublé à louer, Laumière, Paris 19e, 500 €</p>
-      <p class="pub-compte">@agence.gnrale · 29 novembre</p>
-      <p class="chiffres"><strong>16 200</strong> vues · <strong>514</strong> likes · <strong>39</strong> commentaires</p>
-      <a href="https://www.tiktok.com/@agence.gnrale/video/7713517394098064679">Voir la vidéo</a>
-    </li>
-    <li>
-      <p class="pub-titre">« Acheter ou louer ? Le débat est ouvert. »</p>
-      <p class="pub-compte">@ashdimoni · 29 novembre</p>
-      <p class="chiffres"><strong>13 266</strong> vues · <strong>415</strong> likes · <strong>67</strong> commentaires</p>
-      <a href="https://www.tiktok.com/@ashdimoni/video/7713527892117966113">Voir la vidéo</a>
-    </li>
-    <li>
-      <p class="pub-titre">2 pièces de 58 m² rénové à Neuilly, « Commentez INFO »</p>
-      <p class="pub-compte">@by.traosphere · 27 novembre</p>
-      <p class="chiffres"><strong>13 226</strong> vues · <strong>1 648</strong> likes · <strong>11</strong> commentaires</p>
-      <a href="https://www.tiktok.com/@by.traosphere/video/7712891891993414945">Voir la vidéo</a>
-    </li>
-  </ol>
+    <section class="note">
+      <p><strong>Les posts qui cartonnent : pas de données cette semaine.</strong></p>
+      <p>La veille sur TikTok, Instagram, YouTube et Reddit n'a rien pu remonter (accès bloqués côté outil). Aucune publication virale n'a donc pu être vérifiée.</p>
+      <p>Rien n'a été inventé. Dès que la veille réseaux refonctionne, cette page pourra lister les vidéos qui marchent le mieux, avec leurs liens et leurs chiffres.</p>
+    </section>
 
-  <p class="note">Cette semaine, YouTube et Instagram n'ont rien donné : la recherche n'a pas pu y accéder. Ce point repose donc surtout sur TikTok.</p>
-
-</main>
+    <footer>
+      Veille immo hebdomadaire. Seules les infos vérifiées sont affichées.
+    </footer>
+  </div>
 </body>
 </html>
